@@ -1,0 +1,14 @@
+# Environment variables and API keys
+.env
+.env.*
+
+# Virtual environment
+.venv/
+venv/
+
+# Uploaded PDF files
+uploads/
+
+# Python cache
+__pycache__/
+*.pyc
